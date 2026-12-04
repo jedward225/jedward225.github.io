@@ -34,6 +34,11 @@
     "width": 1040,
     "height": 507
   },
+  "/assets/img/coco-matrix-logo.png": {
+    "src": "/assets/img/optimized/coco-matrix-logo.webp",
+    "width": 104,
+    "height": 77
+  },
   "/assets/img/coffeepig.jpg": {
     "src": "/assets/img/optimized/coffeepig.webp",
     "width": 64,
@@ -53,6 +58,11 @@
     "src": "/assets/img/optimized/embodied-reasoner.webp",
     "width": 1040,
     "height": 633
+  },
+  "/assets/img/eva-survey.png": {
+    "src": "/assets/img/optimized/eva-survey.webp",
+    "width": 1040,
+    "height": 477
   },
   "/assets/img/harry-potter.jpg": {
     "src": "/assets/img/optimized/harry-potter.webp",
@@ -79,6 +89,16 @@
     "width": 300,
     "height": 300
   },
+  "/assets/img/omni-reason.png": {
+    "src": "/assets/img/optimized/omni-reason.webp",
+    "width": 1040,
+    "height": 616
+  },
+  "/assets/img/regain-teaser-rss.png": {
+    "src": "/assets/img/optimized/regain-teaser-rss.webp",
+    "width": 1040,
+    "height": 429
+  },
   "/assets/img/robocoach.png": {
     "src": "/assets/img/optimized/robocoach.webp",
     "width": 1040,
@@ -88,6 +108,16 @@
     "src": "/assets/img/optimized/roboretry_workshop.drawio.webp",
     "width": 1040,
     "height": 565
+  },
+  "/assets/img/robots-last-exam.jpg": {
+    "src": "/assets/img/optimized/robots-last-exam.webp",
+    "width": 800,
+    "height": 450
+  },
+  "/assets/img/uni-robot-agent.png": {
+    "src": "/assets/img/optimized/uni-robot-agent.webp",
+    "width": 1040,
+    "height": 723
   },
   "/assets/img/viewrope.png": {
     "src": "/assets/img/optimized/viewrope.webp",

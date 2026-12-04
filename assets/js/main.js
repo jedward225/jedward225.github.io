@@ -114,14 +114,33 @@ function initPublications() {
   if (!section) return;
   const controls = section.querySelector('.publication-filter');
   const buttons = section.querySelectorAll('.publication-filter-btn');
-  if (!controls || !buttons.length) return;
+  const selected = section.querySelector('.publications-selected');
+  const all = section.querySelector('.publications-all');
+  if (!controls || !buttons.length || !selected || !all) return;
+
+  const items = Array.from(all.querySelectorAll('.publication-item'));
+  const itemsById = new Map(Array.from(section.querySelectorAll('.publication-item'), item => [item.id, item]));
+  const groups = Array.from(selected.querySelectorAll('.publication-group'), group => ({
+    group,
+    items: group.dataset.publicationIds.split(' ').map(id => itemsById.get(`pub-${id}`))
+  }));
+  if (!groups.length) return;
+
   const filter = value => {
+    if (section.dataset.filter === value) return;
+    const showSelected = value === 'selected';
+    if (showSelected) {
+      groups.forEach(({ group, items }) => {
+        group.append(...items);
+        group.hidden = false;
+      });
+      all.querySelectorAll('video').forEach(video => video.pause());
+    } else {
+      all.append(...items);
+    }
+    selected.hidden = !showSelected;
+    all.hidden = showSelected;
     section.dataset.filter = value;
-    section.querySelectorAll('.publication-item').forEach(item => {
-      const hidden = value === 'selected' && item.dataset.selected !== 'true';
-      item.hidden = hidden;
-      if (hidden) item.querySelectorAll('video').forEach(video => video.pause());
-    });
     buttons.forEach(button => {
       const active = button.dataset.publicationFilter === value;
       button.classList.toggle('active', active);
@@ -129,7 +148,17 @@ function initPublications() {
     });
   };
   buttons.forEach(button => button.addEventListener('click', () => filter(button.dataset.publicationFilter)));
+  const revealLinkedPublication = () => {
+    const publication = itemsById.get(location.hash.slice(1));
+    if (!publication) return;
+    const panel = publication.closest('.publications-selected, .publications-all');
+    if (!panel.hidden) return;
+    filter(panel === all ? 'all' : 'selected');
+    publication.scrollIntoView();
+  };
   filter('selected');
+  revealLinkedPublication();
+  window.addEventListener('hashchange', revealLinkedPublication);
   controls.hidden = false;
 }
 

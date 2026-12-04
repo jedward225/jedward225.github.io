@@ -17,12 +17,14 @@ Open <http://localhost:4000>. Restart Jekyll after changing `_config.yml`.
 ## Editing content
 
 - `_data/news.yml`: news, sorted newest first. Dates use `YYYY-MM-01` for month precision; only the month is displayed. The DEX-X announcement uses September 2026 as the posting month.
-- `_data/publications.yml`: ordered publications, structured authors, links, media, and `selected` status.
+- `_data/research_directions.yml`: Selected Research groups and their ordered work IDs.
+- `_data/publications.yml`: All Publications sorts by `date` (arXiv v1 if available, otherwise the dated project release or workshop).
+- `_data/ongoing_research.yml`: ongoing project cards in Selected Research.
 - `_data/experiences.yml`: experiences in display order. Titles and details support inline HTML.
-- `index.md`: biography, projects, awards, services and interests. Update its `last_modified_at` when editing content.
+- `index.md`: biography, projects, talks, awards, services and interests. Update its `last_modified_at` when editing content.
 - `_sass/`: component styles; `assets/css/main.scss` imports them.
 
-Keep Experience before Publications. Content remains readable without JavaScript;
+Keep Experience before Research. Content remains readable without JavaScript;
 filtering, news expansion and the carousel are progressive enhancements.
 
 ## Media

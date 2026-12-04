@@ -1,5 +1,46 @@
+- id: robots-last-exam
+  date: '2026-12-02'
+  title: A Pilot of Robots’ Last Exam
+  authors:
+  - name: Yutao Ouyang
+    marker: '*'
+  - name: Jiajun Liu
+    marker: '*'
+    self: true
+  - name: Zonglin Di
+    marker: '*'
+  - name: Jiahao Zhao
+    marker: '*'
+  - name: Qineng Wang
+    marker: '*'
+  - name: Haozhe Lou
+    marker: '*'
+  - name: Zi Wang
+  - name: Zhen Wu
+  - name: Jiatong Xia
+  - name: Chang Dong
+  - name: Lingqiao Liu
+  - name: Yuxin Zuo
+  - name: Jiankun Zhong
+  - name: Yinhe Wang
+  - name: Yiming Li
+  - name: Yiyou Sun
+  - name: Wenbo Zhang
+    marker: '*'
+  - name: Mengdi Xu
+    url: https://www.mengdixu.me/
+  - name: Xiaoyu Huang
+    marker: '*'
+  venue: Preprint
+  links:
+  - label: arXiv
+    url: https://arxiv.org/abs/2612.04318
+  - label: Project
+    url: https://robots-last-exam.com/
+  image: /assets/img/robots-last-exam.jpg
+  image_alt: A robot at a counter in a simulated workspace from Robots’ Last Exam
 - id: robocoach
-  selected: true
+  date: '2026-09-30'
   title: 'RoboCoach: World Models as Active Coaches for Compositional Robot Skills'
   authors:
   - name: Jiajun Liu
@@ -43,7 +84,7 @@
   poster: /assets/img/robocoach-ai-poster.png
   image_alt: RoboCoach demonstration of world models coaching compositional robot skills
 - id: roboretry
-  selected: true
+  date: '2026-06-03'
   title: What Do VLAs Actually Learn through In-Context Failure Conditioning?
   authors:
   - name: Jiajun Liu
@@ -78,8 +119,93 @@
     url: https://modelscope.cn/datasets/ZZ0131/FailureSlot
   image: /assets/img/roboretry_workshop.drawio.png
   image_alt: RoboRetry
+- id: eva-survey
+  date: '2026-11-29'
+  title: 'Self-Improving Embodied Agents: Making the Leap from Virtual to Real Worlds'
+  authors:
+  - name: Chang Dong
+  - name: Jiatong Xia
+  - name: Wenxuan Song
+  - name: Lishan Yang
+  - name: Jiajun Liu
+    self: true
+  - name: King Hang Wong
+  - name: Fuhao Li
+  - name: Yikai Qin
+  - name: Wenze Wang
+  - name: Mingjian Liang
+  - name: Junlin Hao
+  - name: Yue Chen
+  - name: Yutao Ouyang
+  - name: Wenbo Zhang
+  - name: Huazhe Xu
+  - name: Chao Yu
+  - name: Hao Dong
+  - name: Flood Sung
+  - name: Xionghui Chen
+  - name: Haoang Li
+  - name: Shiyu Huang
+  - name: Feras Dayoub
+  - name: Minh Hoai
+  - name: Lingqiao Liu
+  - name: Mengdi Xu
+    marker: †
+    url: https://www.mengdixu.me/
+  venue: Survey · Preprint
+  links:
+  - label: arXiv
+    url: https://arxiv.org/abs/2611.39809
+  - label: Research overview
+    url: https://roboprobe.org/blog/self-improving-embodied-agents/
+  image: /assets/img/eva-survey.png
+  image_alt: The EVA framework for the transition from virtual agency to physical-world agency
+- id: uni-robot-agent
+  date: '2026-11-01'
+  title: 'Democratizing Robot-Use Agents: A Unified Harness with Open Models'
+  authors:
+  - name: Jiarui Yuan
+  - name: Yuxin Zuo
+  - name: Xiaoyu Huang
+  - name: Wenbo Zhang
+  - name: Kwanyoung Park
+  - name: Junlin Yang
+  - name: Tianxiang Zhang
+  - name: Ruoqu Chen
+    url: https://gcfy63821.github.io/
+  - name: Yutao Ouyang
+  - name: Bingxiang He
+  - name: Xingtai Lv
+  - name: Hongjin Wu
+  - name: Jiajun Liu
+    self: true
+  - name: Jiahao Zhao
+  - name: Tianwei Luo
+  - name: Haozhan Li
+  - name: Cheng Qian
+  - name: Jiaxin Ge
+  - name: Huan-ang Gao
+  - name: Kaisen Yang
+  - name: Jiaqi Deng
+  - name: Qixin Xu
+  - name: Siqiao Huang
+  - name: Bowen Zhou
+  - name: Mengdi Xu
+    url: https://www.mengdixu.me/
+  - name: Zhiyuan Liu
+  - name: Pieter Abbeel
+  - name: Ning Ding
+  venue: Preprint
+  links:
+  - label: arXiv
+    url: https://arxiv.org/abs/2611.01560
+  - label: Project
+    url: https://openrua.ai/uni-robot-agent
+  - label: Code
+    url: https://github.com/Open-RUA/uni-robot-agent
+  image: /assets/img/uni-robot-agent.png
+  image_alt: uni-robot-agent architecture and benchmark results for simulation and real robots
 - id: viewrope
-  selected: true
+  date: '2026-02-08'
   title: Geometry-Aware Rotary Position Embedding for Consistent Video World Model
   authors:
   - name: Chendong Xiang
@@ -118,8 +244,25 @@
     url: https://modelscope.cn/datasets/JEdward/viewbench-dataset
   image: /assets/img/viewrope.png
   image_alt: ViewRoPE
+- id: omni-reason
+  date: '2026-11-25'
+  title: 'Omni-Reason: A General Video Model That Solves More Than 100 Computer Vision Tasks'
+  authors:
+  - name: Omni-Reason Team
+  venue: Technical Report
+  links:
+  - label: Paper
+    url: https://hokindeng.com/preprint.pdf
+  - label: Project
+    url: https://omni-reason.com/
+  - label: Code
+    url: https://github.com/hokindeng/omni-reason
+  - label: Huggingface
+    url: https://huggingface.co/Omni-Reason/Omni-Reason-1
+  image: /assets/img/omni-reason.png
+  image_alt: Omni-Reason paper teaser
 - id: humit
-  selected: false
+  date: '2026-10-21'
   title: 'HuMiT: Low-Latency Whole-Body Humanoid Teleoperation via Minimal Reference Tracking'
   authors:
   - name: Liu Cao
@@ -148,7 +291,7 @@
   poster: /assets/img/optimized/humit-poster.webp
   image_alt: HuMiT teleoperation demonstration
 - id: causal-action-tokenizer
-  selected: false
+  date: '2026-09-28'
   title: Rethinking Causal Action Tokenization with Conditional Annealing in Flow Matching
   authors:
   - name: Chenyu Zhang
@@ -185,7 +328,7 @@
   image: /assets/img/catok.png
   image_alt: Causal Action Tokenizer
 - id: dexx
-  selected: false
+  date: '2026-09-07'
   title: Learning Visual-Tactile Dexterous Manipulation From Human Videos with Simulated Interaction
   authors:
   - name: Ruoqu Chen
@@ -220,7 +363,7 @@
   image: /assets/img/dexx.png
   image_alt: DEX-X
 - id: embodied-reasoner
-  selected: false
+  date: '2025-03-27'
   title: 'Embodied Reasoner: Synergizing Visual Search, Reasoning, and Action for Embodied Interactive
     Tasks'
   authors:

@@ -1,0 +1,36 @@
+- id: regain
+  title: 'REGAIN: Understanding Failure Handling in Robot Foundation Models'
+  authors:
+  - name: Jiajun Liu
+    marker: '*'
+    self: true
+  - name: Yifan Chen
+    marker: '*'
+    url: https://cyf-24.github.io/
+  - name: Mingkang Zhang
+    marker: '*'
+  - name: Yangming Xiong
+    marker: '*'
+  - name: Heyang Li
+  - name: Chenyu Zhang
+    url: https://chenyuzhangx.github.io/
+  - name: Haozhe Lou
+  - name: Weili Fu
+  - name: Chuxi Xu
+  - name: Liu Cao
+    url: https://xiaohu-art.github.io/
+  - name: Ruoqu Chen
+    url: https://gcfy63821.github.io/
+  - name: Sicheng He
+  - name: Jinyi Bai
+  - name: Caiyun Liu
+  - name: Yiming Li
+    marker: †
+  - name: Mengdi Xu
+    marker: †
+    url: https://www.mengdixu.me/
+  links:
+  - label: Project
+    url: https://regain-robotics.github.io/
+  image: /assets/img/regain-teaser-rss.png
+  image_alt: REGAIN teaser showing two rollouts from a shared failure state and the detection, recovery, and task rescue evaluations

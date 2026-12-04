@@ -1,0 +1,12 @@
+- id: robot-learning
+  title: Robot Learning from Experience
+  works:
+  - regain
+  - robocoach
+  - roboretry
+  - robots-last-exam
+- id: video-reasoning
+  title: Video Reasoning & World Models
+  works:
+  - viewrope
+  - omni-reason

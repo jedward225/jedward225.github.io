@@ -1,7 +1,7 @@
 ---
 layout: default
 image: /assets/img/1c.png
-last_modified_at: 2026-10-28
+last_modified_at: 2026-12-03
 ---
 
 <div class="home">
@@ -54,27 +54,45 @@ last_modified_at: 2026-10-28
   </div>
 
 
-  <!-- Research Experiences Section -->
+  <!-- Experiences Section -->
   <div class="research" id="research">
-    <h2>Research Experiences</h2>
+    <h2>Experiences</h2>
     {% for experience in site.data.experiences %}
       {% include experience.html experience=experience %}
     {% endfor %}
   </div>
 
 
-  <!-- Publications Section -->
+  <!-- Research Section -->
   <div class="publications" id="publications">
-    <h2>Publications & Preprints</h2>
-    <p class="section-note">* denotes equal contribution; † denotes corresponding author.</p>
-    <div class="publication-filter" role="group" aria-label="Publication filter" hidden>
-      <button class="publication-filter-btn active" type="button" data-publication-filter="selected" aria-pressed="true">Selected</button>
-      <button class="publication-filter-btn" type="button" data-publication-filter="all" aria-pressed="false">All</button>
+    <h2>Research</h2>
+    <p class="section-note">* denotes equal contribution. † denotes corresponding author.</p>
+    <div class="publication-filter" role="group" aria-label="Research view" hidden>
+      <button class="publication-filter-btn active" type="button" data-publication-filter="selected" aria-pressed="true">Selected Research</button>
+      <button class="publication-filter-btn" type="button" data-publication-filter="all" aria-pressed="false">All Publications</button>
     </div>
 
-    {% for publication in site.data.publications %}
-      {% include publication.html publication=publication %}
-    {% endfor %}
+    <div class="publications-selected">
+      {% for direction in site.data.research_directions %}
+        {% assign projects = site.data.ongoing_research | where_exp: 'project', 'direction.works contains project.id' %}
+        <section class="publication-group" aria-labelledby="{{ direction.id }}"
+                 data-publication-ids="{{ direction.works | join: ' ' | escape }}"
+                 {% if projects.size == 0 %}hidden{% endif %}>
+          <h3 id="{{ direction.id }}">{{ direction.title | escape }}</h3>
+          {% for project in projects %}
+            {% include publication.html publication=project %}
+          {% endfor %}
+        </section>
+      {% endfor %}
+    </div>
+
+    <div class="publications-all">
+      <h3 class="publication-list-heading">All publications</h3>
+      {% assign publications_by_date = site.data.publications | sort: 'date' | reverse %}
+      {% for publication in publications_by_date %}
+        {% include publication.html publication=publication %}
+      {% endfor %}
+    </div>
   </div>
 
 
@@ -95,7 +113,21 @@ last_modified_at: 2026-10-28
         Embodied-Reasoner (ER.) is a multimodal model designed for deep reasoning and long-horizon interaction. Through OSPP, similar to GSoC, I was selected by the <a href="https://www.agiros.org.cn/#/index">AGIROS</a> Community as the contributor responsible for ER. I took charge of benchmarking ER. on ALFRED and contributed to resolving two key bottlenecks: ambiguity in distinguishing identical object instances and imprecise targeting of large objects, thereby improving spatial accuracy and interaction robustness.
       </p>
     </div>
-    
+
+    <div class="project-description-item">
+      <h3>uni-robot-agent</h3>
+      <div class="project-meta">
+        <p class="project-role">Contributor</p>
+        <div class="publication-links">
+          <a href="https://openrua.ai/uni-robot-agent" target="_blank" rel="noopener noreferrer">Project</a>
+          <a href="https://github.com/Open-RUA/uni-robot-agent" target="_blank" rel="noopener noreferrer">Code</a>
+        </div>
+      </div>
+      <p>
+        Contributed to a unified robot-use agent harness that decouples heterogeneous robotic environments from standardized perception and manipulation tools, enabling consistent cross-environment interaction and scalable experience collection for future agentic training. With the open-weight Qwen3.8-Flash-Next, the harness achieved a 31.39 RoboDojo score, compared with 1.90 for RoboProbe using the same model (+29.49 points), and a 53.50/100 real-world score across 19 manipulation tasks in zero-shot evaluation.
+      </p>
+    </div>
+
     <div class="project-description-item">
       <h3>RAGEN & VAGEN: Training Agents by Reinforcing Reasoning</h3>
       <div class="project-meta">
@@ -116,11 +148,11 @@ last_modified_at: 2026-10-28
   <div class="awards" id="awards">
     <h2>Selected Awards</h2>
     <ul>
+      <li><span><span class="award-highlight">SenseTime Scholarship Nomination Award</span></span> <span class="date-right">Jun 2026</span></li>
       <li><span><span class="award-highlight">Most Potential Award</span>, Open Source Promotion Plan (OSPP) 2025</span> <span class="date-right">Dec 2025</span></li>
-      <li><span><span class="award-highlight">Gold Medal</span>, International Collegiate Programming Contest (ICPC) Asia Regional (Wuhan)</span> <span class="date-right">Nov 2025</span></li>
+      <li><span><span class="award-highlight">Gold Medal</span>, International Collegiate Programming Contest (ICPC) Asia Regional</span> <span class="date-right">Nov 2025</span></li>
       <li><span><span class="award-highlight">Gold Medal</span>, "Xiaomi Cup" China Collegiate Programming Contest (CCPC) Invitational Contest</span> <span class="date-right">Apr 2025</span></li>
       <li><span><span class="award-highlight">Silver Medal</span>, International Collegiate Programming Contest (ICPC) <span class="award-highlight">East-Asia Continent Final</span></span> <span class="date-right">Dec 2024</span></li>
-      <li><span><span class="award-highlight">Silver Medal</span>, 2024 CCF Collegiate Computer Systems & Programming Contest (CCSP)</span> <span class="date-right">Oct 2024</span></li>
     </ul>
   </div>
 
@@ -141,6 +173,7 @@ last_modified_at: 2026-10-28
     <h2>Services & Presentations</h2>
     <ul>
       <li> <strong>Conference Reviewer:</strong> ICLR 2027</li>
+      <li id="talk-ccf-world-model"> <strong>Invited Talk:</strong> <span lang="zh-CN">《从失败中学习：世界模型驱动的机器人自我改进》</span><div class="service-detail">Invited by <span lang="zh-CN">青稞社区 · 第三届 CCF 程序员大会 · World Model 专题论坛</span></div></li>
       <li> <strong>Invited Talk:</strong> "My Perspective on Embodied AI" (《我眼中的具身智能》)<div class="service-detail">Invited by PG Club and IBCA Club, Renmin University of China</div></li>
       <li> <strong>Invited Talk:</strong> "Robot Learning from Failure and Physical RSI"<div class="service-detail">Invited by <a href="https://ml.cs.tsinghua.edu.cn/" target="_blank" rel="noopener noreferrer">TSAIL-Group</a> and <a href="https://bigeye.au.tsinghua.edu.cn/" target="_blank" rel="noopener noreferrer">BigEye-Lab</a>, Tsinghua University</div></li>
       <li> <strong>Invited Video:</strong> "My Experience Using AI+ Tools to Create Videos"<div class="service-detail">Invited by CCF for <em>China National Computer Conference (CNCC)</em> Super Forum</div></li>

@@ -1,10 +1,12 @@
 {% assign experience = include.experience %}
 <div class="research-item">
   <div class="research-aside">
-    <div class="research-logo">
+    <div class="research-logo{% if experience.monochrome_logo %} research-logo-monochrome{% endif %}">
       {% include image.html src=experience.image alt=experience.image_alt %}
     </div>
+    {% if experience.date %}
     <div class="research-date">{{ experience.date }}</div>
+    {% endif %}
   </div>
   <div class="research-content">
     <div class="research-header"><h3 class="research-title">{{ experience.title }}</h3></div>
