@@ -59,6 +59,11 @@
     "width": 1040,
     "height": 633
   },
+  "/assets/img/etherwm.png": {
+    "src": "/assets/img/optimized/etherwm.webp",
+    "width": 1040,
+    "height": 585
+  },
   "/assets/img/eva-survey.png": {
     "src": "/assets/img/optimized/eva-survey.webp",
     "width": 1040,
@@ -123,5 +128,10 @@
     "src": "/assets/img/optimized/viewrope.webp",
     "width": 1040,
     "height": 526
+  },
+  "/assets/img/xsteer.jpg": {
+    "src": "/assets/img/optimized/xsteer.webp",
+    "width": 800,
+    "height": 450
   }
 }

@@ -1,36 +1,154 @@
+- id: xsteer
+  date: '2026-12-17'
+  title: 'XSteer: A Benchmark for Robot Policy Steerability'
+  authors:
+  - name: He-Yang Xu
+  - name: Pingyue Sheng
+  - name: Xinyao Qin
+  - name: Yujie Zhao
+  - name: Jiaxin Fang
+  - name: Ruoqu Chen
+    url: https://gcfy63821.github.io/
+  - name: Chenyu Zhang
+    url: https://chenyuzhangx.github.io/
+  - name: Yidan Lu
+  - name: Yuxiang Xie
+  - name: Wenbo Zhang
+  - name: Mingyuan Jia
+  - name: Feiyang Xue
+  - name: Jiajun Liu
+    self: true
+  - name: Lvpan Cai
+  - name: Yiduo Li
+  - name: Jiyuan Liu
+  - name: Baijun Ye
+  - name: Junqi Jing
+  - name: Xiaoyan Cong
+  - name: Yuyang Wang
+  - name: Qiwei Li
+  - name: Tianfan Xue
+  - name: Ping Luo
+  - name: Xiu-Shen Wei
+  - name: Wei Sui
+  - name: Weiyu Liu
+  - name: Xueyan Zou
+  - name: Jiayuan Gu
+  - name: Hang Zhao
+    url: https://hangzhaomit.github.io/
+  - name: Weikang Wan
+    marker: †
+    url: https://wkwan7.github.io/
+  - name: Yuxiang Gao
+    marker: †
+  - name: Mengdi Xu
+    marker: †
+    url: https://www.mengdixu.me/
+  venue: Technical Report
+  links:
+  - label: Paper
+    url: https://xsteerbench.github.io/XSteer_Paper.pdf
+  - label: Project
+    url: https://xsteerbench.github.io/
+  - label: Code
+    url: https://github.com/CoCoMatrix/XSteer
+  - label: Huggingface
+    url: https://huggingface.co/datasets/COCOMatrix/XSteer
+  image: /assets/img/xsteer.jpg
+  image_alt: A grid of robot manipulation and demonstration scenes from XSteer
+- id: etherwm
+  date: '2026-12-16'
+  title: 'EtherWM: Large Video Models for Minute-Long Robot World Modeling'
+  authors:
+  - name: Shiqin Nie
+    marker: '*'
+  - name: Junyu Wu
+    marker: '*'
+  - name: Youyi Kou
+  - name: Xiang Liu
+  - name: Brian Qiu
+  - name: Yinchen Tian
+  - name: Baohua Yin
+  - name: Jiajun Liu
+    self: true
+  - name: Jingheng Ma
+  - name: Shiji Zhou
+  - name: Guocai Yao
+    url: https://scholar.google.com/citations?user=FLkv_vIAAAAJ&hl=zh-CN
+  - name: Zhiwei Yu
+  - name: Pengwei Wang
+  - name: Zeyu Zhang
+    url: https://zeyuzhang.com/
+  - name: Zhaoxin Fan
+    url: https://zhaoxinf.github.io/
+  - name: Mengdi Xu
+    url: https://www.mengdixu.me/
+  - name: Miao Liu
+  - name: TieLin Shi
+    marker: †
+    url: https://mse.hust.edu.cn/info/1148/1481.htm
+  - name: Sen Cui
+    marker: †
+    url: https://sencui-thu.github.io/
+  - name: Changshui Zhang
+    marker: †
+    url: https://scholar.google.com/citations?user=GL9M37YAAAAJ&hl=zh-CN
+  venue: Preprint
+  links:
+  - label: arXiv
+    url: https://arxiv.org/abs/2612.26939
+  - label: Project
+    url: https://etherwm.github.io/
+  image: /assets/img/etherwm.png
+  image_alt: EtherWM overview of action-conditioned robot world modeling and evaluation
 - id: robots-last-exam
   date: '2026-12-02'
   title: A Pilot of Robots’ Last Exam
   authors:
   - name: Yutao Ouyang
     marker: '*'
+    url: https://shihusi.github.io/
   - name: Jiajun Liu
     marker: '*'
     self: true
   - name: Zonglin Di
     marker: '*'
+    url: https://elegantlin.github.io/
   - name: Jiahao Zhao
     marker: '*'
+    url: https://github.com/bubble65
   - name: Qineng Wang
     marker: '*'
+    url: https://qinengwang-aiden.github.io/
   - name: Haozhe Lou
     marker: '*'
+    url: https://haozhelou.com/
   - name: Zi Wang
+    url: https://ziwang1105.github.io/
   - name: Zhen Wu
+    url: https://zhenwu061.github.io/
   - name: Jiatong Xia
+    url: https://jiatongxia.github.io/
   - name: Chang Dong
+    url: https://github.com/Chang-AIML
   - name: Lingqiao Liu
+    url: https://lingqiao-adelaide.github.io/lingqiaoliu.github.io/
   - name: Yuxin Zuo
+    url: https://github.com/yuxinzuo
   - name: Jiankun Zhong
+    url: https://github.com/cre185/
   - name: Yinhe Wang
   - name: Yiming Li
+    url: https://yimingli-page.github.io/
   - name: Yiyou Sun
+    url: https://sunyiyou.github.io/
   - name: Wenbo Zhang
     marker: '*'
+    url: https://zwbx.github.io/
   - name: Mengdi Xu
     url: https://www.mengdixu.me/
   - name: Xiaoyu Huang
     marker: '*'
+    url: https://whoknowsssss.github.io/al-folio/
   venue: Preprint
   links:
   - label: arXiv
@@ -68,7 +186,7 @@
   - name: Changshui Zhang
     marker: †
     url: https://scholar.google.com/citations?user=GL9M37YAAAAJ&hl=zh-CN
-  venue: Preprint
+  venue: International Conference on Learning Representations (ICLR), 2027
   links:
   - label: arXiv
     url: https://arxiv.org/abs/2609.39685
@@ -124,8 +242,11 @@
   title: 'Self-Improving Embodied Agents: Making the Leap from Virtual to Real Worlds'
   authors:
   - name: Chang Dong
+    url: https://github.com/Chang-AIML
   - name: Jiatong Xia
+    url: https://jiatongxia.github.io/
   - name: Wenxuan Song
+    url: https://songwxuan.github.io/
   - name: Lishan Yang
   - name: Jiajun Liu
     self: true
@@ -137,17 +258,26 @@
   - name: Junlin Hao
   - name: Yue Chen
   - name: Yutao Ouyang
+    url: https://shihusi.github.io/
   - name: Wenbo Zhang
+    url: https://zwbx.github.io/
   - name: Huazhe Xu
+    url: http://hxu.rocks/index.html
   - name: Chao Yu
+    url: https://zoeyuchao.github.io/
   - name: Hao Dong
+    url: https://zsdonghao.github.io/
   - name: Flood Sung
   - name: Xionghui Chen
   - name: Haoang Li
+    url: https://sites.google.com/view/haoangli/homepage
   - name: Shiyu Huang
   - name: Feras Dayoub
+    url: https://ferasdayoub.com/
   - name: Minh Hoai
+    url: https://researchers.adelaide.edu.au/profile/minhhoai.nguyen
   - name: Lingqiao Liu
+    url: https://lingqiao-adelaide.github.io/lingqiaoliu.github.io/
   - name: Mengdi Xu
     marker: †
     url: https://www.mengdixu.me/
@@ -164,36 +294,56 @@
   title: 'Democratizing Robot-Use Agents: A Unified Harness with Open Models'
   authors:
   - name: Jiarui Yuan
+    url: https://1rubbishyuan.github.io/
   - name: Yuxin Zuo
+    url: https://github.com/yuxinzuo
   - name: Xiaoyu Huang
+    url: https://whoknowsssss.github.io/al-folio/
   - name: Wenbo Zhang
+    url: https://zwbx.github.io/
   - name: Kwanyoung Park
+    url: https://kwanyoungpark.github.io/
   - name: Junlin Yang
+    url: https://yangjl2003.github.io/
   - name: Tianxiang Zhang
+    url: https://c3i.ee.tsinghua.edu.cn/people/tianxiang_zhang/
   - name: Ruoqu Chen
     url: https://gcfy63821.github.io/
   - name: Yutao Ouyang
+    url: https://shihusi.github.io/
   - name: Bingxiang He
+    url: https://hbx-hbx.github.io/
   - name: Xingtai Lv
+    url: https://telxt.github.io/
   - name: Hongjin Wu
   - name: Jiajun Liu
     self: true
   - name: Jiahao Zhao
+    url: https://github.com/bubble65
   - name: Tianwei Luo
   - name: Haozhan Li
+    url: https://c3i.ee.tsinghua.edu.cn/people/haozhan_li/
   - name: Cheng Qian
+    url: https://qiancheng0.github.io/
   - name: Jiaxin Ge
+    url: https://gejiaxin.org/
   - name: Huan-ang Gao
+    url: https://c7w.tech/
   - name: Kaisen Yang
+    url: https://yks23.github.io/
   - name: Jiaqi Deng
   - name: Qixin Xu
   - name: Siqiao Huang
   - name: Bowen Zhou
+    url: https://c3i.ee.tsinghua.edu.cn/people/bowen_zhou/
   - name: Mengdi Xu
     url: https://www.mengdixu.me/
   - name: Zhiyuan Liu
+    url: https://nlp.csai.tsinghua.edu.cn/~lzy/
   - name: Pieter Abbeel
+    url: https://people.eecs.berkeley.edu/~pabbeel/
   - name: Ning Ding
+    url: https://www.stingning.cn/
   venue: Preprint
   links:
   - label: arXiv
@@ -274,7 +424,9 @@
   - name: Jiajun Liu
     self: true
   - name: Mingzhi Pei
+    url: https://pmz-enterprise.github.io/
   - name: Zihao Wang
+    url: https://ggkiller-air.github.io/
   - name: Zhongyu Li
     marker: †
     url: https://zyliatzju.github.io/
@@ -338,12 +490,15 @@
   - name: Liu Cao
     url: https://xiaohu-art.github.io/
   - name: Zihao Wang
+    url: https://ggkiller-air.github.io/
   - name: Botian Xu
     url: https://btx0424.github.io/
   - name: Shiqin Tong
+    url: https://skyetn.github.io/
   - name: Jiajun Liu
     self: true
   - name: Mingzhi Pei
+    url: https://pmz-enterprise.github.io/
   - name: Chenyu Zhang
     url: https://chenyuzhangx.github.io/
   - name: Wanli Xing
@@ -374,6 +529,7 @@
     marker: '*'
     url: https://scholar.google.com/citations?user=MOuO2xIAAAAJ&
   - name: Gangao Liu
+    url: https://github.com/iGangao
   - name: Huixin Xu
   - name: Yiwei Jiang
   - name: Yongliang Shen

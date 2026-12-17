@@ -1,5 +1,8 @@
+- date: '2026-12-17'
+  text: <a href="https://robocoach-ai.github.io/" target="_blank" rel="noopener noreferrer">RoboCoach</a> was accepted to ICLR 2027.
+    World Labs cited ViewRoPE in its <a href="https://arxiv.org/html/2612.12474v1#S5.T6" target="_blank" rel="noopener noreferrer">Atlas</a> paper.
 - date: '2026-12-03'
-  text: The <a href="#pub-omni-reason">Omni-Reason</a> technical report, model weights, and benchmark are available.
+  text: The <a href="https://omni-reason.com/" target="_blank" rel="noopener noreferrer">Omni-Reason</a> technical report, model weights, and benchmark are available.
 - date: '2026-11-01'
   text: <a href="https://robots-last-exam.com/contribute/" target="_blank" rel="noopener noreferrer">Robots’ Last Exam</a> is now open to community contributions.
 - date: '2026-10-01'

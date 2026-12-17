@@ -15,6 +15,7 @@
   - name: Chenyu Zhang
     url: https://chenyuzhangx.github.io/
   - name: Haozhe Lou
+    url: https://haozhelou.com/
   - name: Weili Fu
   - name: Chuxi Xu
   - name: Liu Cao
@@ -22,13 +23,16 @@
   - name: Ruoqu Chen
     url: https://gcfy63821.github.io/
   - name: Sicheng He
+    url: https://hesicheng.net/
   - name: Jinyi Bai
   - name: Caiyun Liu
   - name: Yiming Li
     marker: †
+    url: https://yimingli-page.github.io/
   - name: Mengdi Xu
     marker: †
     url: https://www.mengdixu.me/
+  venue: Preprint
   links:
   - label: Project
     url: https://regain-robotics.github.io/
